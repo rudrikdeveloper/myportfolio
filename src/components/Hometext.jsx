@@ -3,10 +3,10 @@ import { FlipWords } from "../components/ui/FlipWords";
 
 export function Hometext() {
   const words = [
-    "Associate Consultant",
+    "Associate-Consultant",
     "Power-BI-Expert",
     "Data-Analyst",
-    "Talent Acquisition",
+    "Talent-Acquisition",
   ];
 
   return (
