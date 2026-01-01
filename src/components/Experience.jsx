@@ -55,7 +55,7 @@ const Experience = () => {
 
         <ul className="w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details
-            position="Business Intelligence Intern"
+            position="HR Intern (HR Analytics)"
             company="Central Electronics Limited, Govt. of India"
             time="Jun-25 - Jul-25"
             address="Ghaziabad, Uttar Pradesh"
@@ -74,7 +74,7 @@ const Experience = () => {
             workClassName="text-justify"
           />
           <Details
-            position="Health Consultant - L1"
+            position="Associate Consultant - US Healthcare & Insurance"
             company="eNoah"
             time="Jun-2020 - April-2021"
             address="Indore, India"

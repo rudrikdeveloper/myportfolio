@@ -48,7 +48,7 @@ const Education = () => {
 
         <ul className="w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details
-            type="Post Graduate Diploma in Management"
+            type="Post Graduate Diploma in Management (HR & BA)"
             time="2024-2026"
             place="Jaipuria School of Business, Ghaziabad"
             info="The program focuses on developing managerial skills, leadership qualities, and strategic thinking through a blend of academic learning and practical exposure. Specialized courses cover areas such as Finance, Marketing, Operations, Human Resources, Business Analytics, Strategic Management, and Organizational Behavior. Completed projects include data analytics initiatives, HR strategy development, and market research analysis using tools like Power BI, Excel, and statistical analysis software. Demonstrated expertise in business intelligence, data-driven decision making, and management consulting methodologies."
