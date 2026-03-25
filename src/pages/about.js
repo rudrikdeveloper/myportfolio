@@ -41,7 +41,7 @@ const About = () => {
                 Biography
               </h2>
               <p className="font-medium text-justify">
-                Hi, I&apos;m Rudrik Raina, a results-driven Business Intelligence professional with a passion for creating insightful, functional, and data-driven digital experiences. With several years of experience in fields like customers services and health consulting, I&apos;m always looking for new and innovative ways to bring my client&apos;s visions to life and achieve their goals.
+                Hi, I&apos;m Rudrik Raina, a Business Intelligence professional with a cross-functional background in customer service, HR operations, and health consulting. I thrive at the intersection of people and data — using analytics to streamline operations, empower teams, and deliver measurable impact for my clients.
               </p>
               <p className="my-4 font-medium text-justify">
                 I believe that analytics is about more than just making dashboards look pretty. It&apos;s about solving problems and creating intuitive, actionable insights for stakeholders.
@@ -72,10 +72,10 @@ const About = () => {
               </div>
               <div className="flex flex-col items-end justify-center xl:items-center">
                 <span className="inline-block text-7xl font-bold md:text-6xl sm:text-5xl xs:text-4xl">
-                  <AnimatedNumbers target={80} />%
+                  <AnimatedNumbers target={50} />%
                 </span>
                 <h2 className="text-xl font-medium capitalize text-dark/75 bluee xl:text-center md:text-lg sm:text-base xs:text-sm">
-                  Talent Acquisition
+                  HR Operations
                 </h2>
               </div>
             </div>

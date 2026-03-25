@@ -55,7 +55,7 @@ const Experience = () => {
 
         <ul className="w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details
-            position="HR Intern (HR Analytics)"
+            position="HR Operations Intern (HR Analytics)"
             company="Central Electronics Limited, Govt. of India"
             time="Jun-25 - Jul-25"
             address="Ghaziabad, Uttar Pradesh"
@@ -63,7 +63,15 @@ const Experience = () => {
             work="Responsibilities involved collecting, cleaning, and structuring HRIS datasets covering recruitment, employee engagement, and retention metrics. Designed and developed interactive dashboards in Power BI and Excel to visualize key KPI's including attrition trends and performance metrics. Leveraged Power BI, Excel (Pivot Tables, Vlookup, Power Query), and data transformation techniques for comprehensive data extraction, analysis, and reporting. Successfully delivered actionable insights to support organizational decision-making and HR analytics initiatives."
             workClassName="text-justify"
           />
-
+          <Details
+            position="Operations Trainee"
+            company="IGT Solutions Pvt. Ltd. (IndiGo Airlines)"
+            time="Mar-22 - Jul-22"
+            address="Bhopal, Madhya Pradesh"
+            companyLink="https://www.igtsolutions.com/"
+            work="Handled inbound customer calls for IndiGo Airlines, assisting passengers with flight reservations, ticket changes, cancellations, and refund requests. Maintained compliance with data confidentiality and information security protocols as per signed NDA, while adhering to strict quality and SLA targets. Gained hands-on exposure to airline CRM tools and ticketing workflows in a BPO setup supporting one of India's largest carriers."
+            workClassName="text-justify"
+          /> 
           <Details
             position="Customer Service Associate - L2"
             company="Magnum"
